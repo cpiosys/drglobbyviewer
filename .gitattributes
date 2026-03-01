@@ -1,0 +1,78 @@
+# Auto detect text files and normalize line endings to LF
+* text=auto
+
+# Source code files
+*.c text eol=lf
+*.cc text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.cs text eol=lf
+*.java text eol=lf
+*.m text eol=lf
+*.mm text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+
+# Configuration files
+*.ini text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.xaml text eol=lf
+*.config text eol=lf
+*.bat text eol=crlf
+*.sh text eol=lf
+*.cmake text eol=lf
+*.mk text eol=lf
+
+# Documentation
+*.md text eol=lf
+*.txt text eol=lf
+*.udn text eol=lf
+
+# Unreal Engine specific files
+*.uproject text eol=lf
+*.uplugin text eol=lf
+*.uasset binary
+*.umap binary
+*.ufont binary
+*.utxt binary
+
+# Visual Studio
+*.sln text eol=crlf
+*.csproj text eol=crlf
+*.vcxproj text eol=crlf
+*.vcxproj.filters text eol=crlf
+
+# Image files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.psd binary
+*.tga binary
+
+# Shader files
+*.usf text eol=lf
+*.ush text eol=lf
+*.hlsl text eol=lf
+*.glsl text eol=lf
+
+# Compiled files
+*.dll binary
+*.exe binary
+*.lib binary
+*.obj binary
+*.o binary
+*.a binary
+*.so binary
+*.dylib binary
+*.pdb binary
+
+# Archives
+*.zip binary
+*.tar binary
+*.rar binary
+*.7z binary
